@@ -12,3 +12,6 @@ Git commands we're learning:
 - git diff
 
 Let's practice these commands!
+
+This line was added to demonstrate git diff.
+We can see changes between working directory and staging area.
