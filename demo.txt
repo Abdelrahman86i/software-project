@@ -1,0 +1,17 @@
+Hello Git!
+This is a demo file to demonstrate Git basics.
+
+Git commands we're learning:
+- git init
+- git clone
+- git config
+- git status
+- git add
+- git commit
+- git log
+- git diff
+
+Let's practice these commands!
+
+This line was added to demonstrate git diff.
+We can see changes between working directory and staging area.
